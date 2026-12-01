@@ -538,7 +538,7 @@ input[type="range"] { width: 100%; accent-color: var(--violet); height: 28px; ma
 .cs-facts dd { margin: 0; font-size: 15.5px; }
 @media (max-width: 760px) { .cs-facts { grid-template-columns: 1fr 1fr; row-gap: 8px; } }
 
-.cs-body { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); padding: clamp(48px, 6vw, 88px) 0; }
+.cs-body { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(48px, 6vw, 88px); }
 .toc { position: sticky; top: 96px; align-self: start; }
 .toc ol { list-style: none; padding: 0; margin: 0; counter-reset: t; }
 .toc li { margin: 0; counter-increment: t; }
@@ -547,7 +547,7 @@ input[type="range"] { width: 100%; accent-color: var(--violet); height: 28px; ma
 .toc a:hover, .toc a[aria-current="true"] { color: var(--text); }
 .toc a[aria-current="true"]::before { color: var(--violet); }
 @media (max-width: 960px) {
-  .cs-body { grid-template-columns: 1fr; }
+  .cs-body { grid-template-columns: minmax(0, 1fr); }
   .toc { position: static; }
   .toc details { border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; }
 }
